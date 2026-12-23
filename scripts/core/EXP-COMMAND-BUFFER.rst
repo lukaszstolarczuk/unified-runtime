@@ -428,7 +428,7 @@ ${x}CommandBufferUpdateSignalEventExp there must also have been a non-null
 
     // Update wait events to a new event
     ${x}_event_handle_t hNewWaitEvents[2] = ...;
-    {x}CommandBufferUpdateWaitEventsExp(hCommand, 2, &hNewWaitEvents);
+    ${x}CommandBufferUpdateWaitEventsExp(hCommand, 2, &hNewWaitEvents);
 
 
 API
